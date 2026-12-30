@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Android Release"
+  short_description: "Check Android signing, budget and release delivery"
+  default_prompt: "Use $github-android-release to check Android release readiness in dry-run mode."

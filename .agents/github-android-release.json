@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "repo": "semperthY/proklyatie-mumii",
+  "repoId": 1322810204,
+  "visibility": "public",
+  "package": "com.example.proklyatiemumii",
+  "versionSource": "app/build.gradle",
+  "workflows": [
+    ".github/workflows/build.yml"
+  ],
+  "signingNames": [],
+  "signingNamesScope": "workflow references only, presence unverified",
+  "cert": null,
+  "ota": "unknown",
+  "rules": "Debug-only workflow. No release signing contract observed. Temporary retention is unspecified.",
+  "retentionDays": 1,
+  "inspectedCommit": "f47db430516bb50541dd0a6db823bd1f9091f37b"
+}
